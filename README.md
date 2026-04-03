@@ -1,44 +1,19 @@
 # Personal Information Remover
 
-A lightweight script that stops you from accidentally sending private customer data to AI models.
+A lightweight script that stops you from accidentally sending private customer data to AI models. 
 
-Lightweight Python tool that scans text and masks:
+It scans raw text and automatically masks:
 - Email addresses
 - Phone numbers
-- Credit card numbers (validated with Luhn checksum)
+- Credit card numbers
 
-## Quick Start
+## Why use this?
+If you are building with OpenAI, Anthropic, or other LLMs, you need to ensure sensitive data doesn't leave your servers. This tool acts as a simple safety filter between your users and external AI APIs.
 
-Requirements: Python 3.9+
+## How to use
+[Insert the setup instructions here once your AI generates the code]
 
-Run with direct text:
+---
 
-```bash
-python3 pir.py --text "Email: john@email.com, Phone: +1 415-555-2671, Card: 4111 1111 1111 1111"
-```
-
-Run with stdin:
-
-```bash
-echo "Contact me at jane@site.org or 555-444-3322" | python3 pir.py
-```
-
-## Output Example
-
-Input:
-
-```text
-Email: john@email.com, Phone: +1 415-555-2671, Card: 4111 1111 1111 1111
-```
-
-Output:
-
-```text
-Email: [EMAIL REMOVED], Phone: [PHONE REMOVED], Card: [CARD REMOVED]
-```
-
-## Run Tests
-
-```bash
-python3 -m unittest -v
-```
+**Need Enterprise AI Security?**
+This is a basic masking tool. For advanced role-based access control, audit logging, and full enterprise AI compliance, visit [Remova](https://remova.org).
