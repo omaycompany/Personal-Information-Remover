@@ -1,0 +1,46 @@
+{
+  "name": "personal-information-remover",
+  "version": "1.0.0",
+  "description": "Lightweight text masking tool for emails, phone numbers, and credit cards. Built by Remova.",
+  "license": "MIT",
+  "author": "Remova",
+  "homepage": "https://www.remova.org",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Remova-org/Personal-Information-Remover.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Remova-org/Personal-Information-Remover/issues"
+  },
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "bin": {
+    "personal-information-remover": "./bin/personal-information-remover.js"
+  },
+  "files": [
+    "src",
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "pii",
+    "privacy",
+    "redaction",
+    "masking",
+    "security",
+    "llm",
+    "openai",
+    "anthropic",
+    "remova",
+    "goexpandia"
+  ]
+}
